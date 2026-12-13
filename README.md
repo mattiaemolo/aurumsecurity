@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="AurumSecurity — Discord Anti-Nuke Bot banner" width="100%">
-</p>
-
 # AurumSecurity — Discord Anti-Nuke Bot
 
 A Discord protection bot with a web dashboard and a Components V2 panel builder.
@@ -30,10 +26,6 @@ The Jest tests cover the dashboard routes and the enforcement logic, so rule cha
 
 - Languages: JavaScript, EJS, CSS
 - Tools: discord.js 14, Express, EJS, Mongoose, Jest, node-cron
-
-## Previews
-
-![AurumSecurity preview](previews/cover.webp)
 
 ## Notes
 
